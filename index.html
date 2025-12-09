@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Velocity Motors</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Ngambil font dari Google  -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth; /* Biar scroll pas klik navbar jadi halus */
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* Styling dasar body */
+    body {
+      background: #0a0a0a;
+      color: white;
+    }
+
+    /* ================= NAVBAR ================= */
+
+    nav {
+      position: fixed; /* Biar navbar nempel di atas */
+      width: 100%;
+      top: 0;
+      background: rgba(0,0,0,0.9);
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between; /* Logo kiri, menu kanan */
+      align-items: center;
+      z-index: 100; /* Biar nggak ketimpa konten lain */
+    }
+
+    /* Warna merah di titik logo */
+    nav h1 span {
+      color: crimson;
+    }
+
+    /* Styling link navbar */
+    nav a {
+      color: white;
+      margin-left: 25px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    /* Efek hover navbar */
+    nav a:hover {
+      color: crimson;
+    }
+
+    /* Pengaturan umum setiap section */
+    section {
+      padding: 100px 10%;
+    }
+
+    /* ================= HERO / HOME ================= */
+
+    .hero {
+      height: 100vh; /* Full layar */
+      background: url("https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1600") center/cover;
+      display: flex;
+      align-items: center;
+    }
+
+    /* Kotak teks di hero */
+    .hero-text {
+      max-width: 500px;
+      background: rgba(0,0,0,0.6);
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 14px;
+      margin-bottom: 20px;
+      color: #ccc;
+    }
+
+    /* Styling tombol */
+    .btn {
+      padding: 10px 20px;
+      background: crimson;
+      border: none;
+      color: white;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      border-radius: 6px;
+    }
+
+    .btn:hover {
+      opacity: 0.8;
+    }
+
+    /* ================= MODELS ================= */
+
+    .models h2 {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    /* Grid buat kartu mobil */
+    .model-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 25px;
+    }
+
+    /* Kartu mobil */
+    .card {
+      background: #111;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    /* Gambar mobil */
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Info di dalam kartu */
+    .card .info {
+      padding: 15px;
+    }
+
+    .card h3 {
+      margin-bottom: 5px;
+    }
+
+    .card p {
+      font-size: 13px;
+      color: #aaa;
+      margin-bottom: 10px;
+    }
+
+    /* ================= ABOUT ================= */
+
+    .about {
+      background: #111;
+      text-align: center;
+    }
+
+    .about p {
+      max-width: 600px;
+      margin: auto;
+      font-size: 14px;
+      color: #ccc;
+    }
+
+    /* ================= CONTACT ================= */
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      margin: 10px 0;
+      color: #ccc;
+    }
+
+    /* ================= FOOTER ================= */
+
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+      font-size: 13px;
+      color: #aaa;
+    }
+
+    /* Responsive kecil: kurangi padding section biar ngga kegedean */
+    @media (max-width: 600px) {
+      section { padding: 80px 6%; }
+      nav { padding: 12px 18px; }
+      .hero-text { max-width: 100%; padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR ATAS -->
+  <nav>
+    <h1>VELOCITY<span>.</span></h1> <!-- Logo website -->
+    <div>
+      <!-- Menu navigasi -->
+      <a href="#home">Home</a>
+      <a href="#models">Models</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- SECTION HOME / HERO -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h2>PHANTOM GT-S</h2>
+      <p>Phantom GT-S adalah simbol kecepatan dan kemewahan dalam satu mobil.</p>
+      <p>Desain futuristik, mesin bertenaga, dan interior premium membuat mobil ini sangat istimewa.</p>
+      <p>Inilah standar baru mobil sport modern.</p>
+      <a href="#models" class="btn">Explore Model</a>
+    </div>
+  </section>
+
+  <!-- SECTION MODELS -->
+  <section class="models" id="models">
+    <h2>Our Models</h2>
+
+    <div class="model-grid">
+
+      <!-- Kartu mobil pertama -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800" alt="Spectre Coupe">
+        <div class="info">
+          <h3>Spectre Coupe</h3>
+          <p>580 HP | $185,000</p>
+          <a class="btn" href="#">Detail</a>
+        </div>
+      </div>
+
+      <!-- Kartu mobil kedua -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?w=800" alt="Inferno RS">
+        <div class="info">
+          <h3>Inferno RS</h3>
+          <p>720 HP | $295,000</p>
+          <a class="btn" href="#">Detail</a>
+        </div>
+      </div>
+
+      <!-- Kartu mobil ketiga -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=800" alt="Shadow GT">
+        <div class="info">
+          <h3>Shadow GT</h3>
+          <p>450 HP | $125,000</p>
+          <a class="btn" href="#">Detail</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION ABOUT -->
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+      Velocity Motors adalah brand mobil sport premium yang mengutamakan performa tinggi,
+      kemewahan, dan teknologi modern sejak 1985.
+    </p>
+  </section>
+
+  <!-- SECTION CONTACT -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Jl. Sudirman No. 123, Jakarta</p>
+    <p>Phone: +62 21 5555 1234</p>
+    <p>Email: info@velocitymotors.com</p>
+  </section>
+
+  <!-- FOOTER PALING BAWAH -->
+  <footer>
+    © 2024 Velocity Motors. All rights reserved.
+  </footer>
+
+</body>
+</html>
